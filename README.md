@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-finding job<br>collaborate with people<br>Mern stack<br>learning<br>i try multiple things and fail
+Working as Jr.SDE<br>collaborate with people<br>Mern stack<br>learning<br>i try multiple things and fail
 
 
 ## 🌐 Socials:
